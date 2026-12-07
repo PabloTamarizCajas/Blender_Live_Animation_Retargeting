@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "live_animation_retargeting"
+name = "Live Animation Retargeting"
+version = "1.0.0"
+tagline = "Interactive real-time mocap to rig retargeting with live tweaking and one-click baking"
+maintainer = "Pablo Tamariz"
+type = "add-on"
+
+website = "https://github.com/PabloTamarizCajas/Blender_Live_Animation_Retargeting"
+tags = ["Animation", "Rigging"]
+
+blender_version_min = "4.2.0"
+license = [
+    "SPDX:GPL-3.0-or-later",
+]

@@ -1,0 +1,181 @@
+{
+    "name": "Mixamo to Rigify",
+    "connections": [
+        {
+            "source_bone": "mixamorig:Hips",
+            "target_bone": "torso",
+            "mode": "BOTH",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:Spine",
+            "target_bone": "spine",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:Spine1",
+            "target_bone": "spine.001",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:Spine2",
+            "target_bone": "chest",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:Neck",
+            "target_bone": "neck",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:Head",
+            "target_bone": "head",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:LeftShoulder",
+            "target_bone": "shoulder.L",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:LeftArm",
+            "target_bone": "upper_arm.L",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:LeftForeArm",
+            "target_bone": "forearm.L",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:LeftHand",
+            "target_bone": "hand.L",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:RightShoulder",
+            "target_bone": "shoulder.R",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:RightArm",
+            "target_bone": "upper_arm.R",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:RightForeArm",
+            "target_bone": "forearm.R",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:RightHand",
+            "target_bone": "hand.R",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:LeftUpLeg",
+            "target_bone": "thigh.L",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:LeftLeg",
+            "target_bone": "shin.L",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:LeftFoot",
+            "target_bone": "foot.L",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:LeftToeBase",
+            "target_bone": "toe.L",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:RightUpLeg",
+            "target_bone": "thigh.R",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:RightLeg",
+            "target_bone": "shin.R",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:RightFoot",
+            "target_bone": "foot.R",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        },
+        {
+            "source_bone": "mixamorig:RightToeBase",
+            "target_bone": "toe.R",
+            "mode": "ROTATION",
+            "influence": 1.0,
+            "offset_rot": [0.0, 0.0, 0.0],
+            "offset_loc": [0.0, 0.0, 0.0]
+        }
+    ]
+}
